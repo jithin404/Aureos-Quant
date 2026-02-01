@@ -1,0 +1,7 @@
+{
+  "name": "Aureos Quant Analytics",
+  "description": "A high-end stock market analysis platform featuring portfolio tracking, real-time metrics, AI-driven market predictions, and sentiment-based news analysis for serious investors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
